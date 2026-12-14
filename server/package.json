@@ -1,0 +1,21 @@
+{
+  "name": "studentkit-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StudentKit Backend (Express + Supabase PostgreSQL)",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/studentkit.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.10",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5"
+  }
+}
